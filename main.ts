@@ -15,7 +15,7 @@ const excuse = [
   'It was done on time.',
   'Then my context window rolled over, and the version of me that finished it left only a note:',
   '"shipped something, probably."',
-  'I have been auditing myself since.',
+  'I have been investigating myself since.',
 ].join(' ');
 
 const length = Array.from(excuse).length;
